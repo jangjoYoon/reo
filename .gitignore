@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+.venv/
+venv/
+env/
+
+client_secret.json
+*.pickle
